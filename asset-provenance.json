@@ -1,0 +1,454 @@
+{
+  "checked": "2026-11-21",
+  "usage": "작품별 디지털 이미지 이용 조건을 적용해 전시·윤곽선 스케치·학생 결과지에 사용.",
+  "works": {
+    "starry": {
+      "title": "별이 빛나는 밤",
+      "artist": "빈센트 반 고흐",
+      "provider": "한국저작권위원회 공유마당",
+      "page": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200018&wrtSn=13215201",
+      "license": "저작권 만료",
+      "permission": "공유마당이 만료 저작물로 공개해 밑그림과 결과지에 쓸 수 있어요.",
+      "terms": "https://gongu.copyright.or.kr/gongu/main/contents.do?menuNo=200091",
+      "edit": "공유마당 원본 기록에 맞춰 미리보기의 가로세로 비율 복원",
+      "policy": "https://gongu.copyright.or.kr/gongu/main/contents.do?menuNo=200091",
+      "download": "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13215201&filePath=L2Rpc2sxL25ld2RhdGEvMjAxOS85Ny9DTFMxMDAwNC8xMzIxNTIwMV9XUlRfMjAxOTExMDhfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+      "acquiredSha256": "7e8e7c93ed7ff5cca451874681d4ab352840febfe37b04c916647e84dc090ce9",
+      "file": "assets/starry.jpg",
+      "pixels": [
+        935,
+        740
+      ],
+      "sha256": "ca451d9659336b8273c839b27da96db0e1be8e0021e6c725c6de8aa2ce31b665",
+      "collection": "뉴욕 현대미술관(MoMA)",
+      "sourcePixels": [
+        1120,
+        740
+      ]
+    },
+    "lilies": {
+      "title": "수련",
+      "artist": "클로드 모네",
+      "provider": "시카고 미술관",
+      "page": "https://www.artic.edu/artworks/16568/water-lilies",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.artic.edu/open-access/open-access-images",
+      "download": "https://web.archive.org/web/20260430214645id_/https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1686,/0/default.jpg",
+      "acquiredSha256": "bab7cc062608fdb0601f3bb43f927eb20516525755a0a519f5f40fb301fe0074",
+      "file": "assets/lilies.jpg",
+      "pixels": [
+        1600,
+        1536
+      ],
+      "sha256": "c79e2d79f33f7bec3071a6590b6fc6ff987b2926e12a2e5d0174a490974cdd38",
+      "objectNumber": "1933.1157",
+      "collectionCredit": "Mr. and Mrs. Martin A. Ryerson Collection",
+      "sourcePixels": [
+        1686,
+        1619
+      ],
+      "museumImage": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1686,/0/default.jpg",
+      "museumRecord": "https://api.artic.edu/api/v1/artworks/16568/manifest.json",
+      "acquisition": "시카고 미술관 공식 IIIF 원본 URL의 2026-04-30 Internet Archive 보존본에서 미술관 JPEG 원본 바이트를 수신. Internet Archive의 공개 CDX 색인에 기록된 원본 URL·시각·SHA-1 및 별도 보존되어 있는 파일의 SHA-256과 검증. 위키미디어 파일 미사용.",
+      "artistCredit": "Digital image courtesy of the Art Institute of Chicago.",
+      "originOfAcquiredFile": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1686,/0/default.jpg",
+      "archivePayloadSHA1Base32": "OY26UI65FML7M3DVC5QETGFMLIQK4QSW",
+      "officialObjectRightsSnapshot": "https://web.archive.org/web/20261113235759/https://www.artic.edu/artworks/16568/water-lilies",
+      "officialRightsPolicySnapshot": "https://web.archive.org/web/20261117005335/https://www.artic.edu/open-access/open-access-images",
+      "mirror": "https://web.archive.org/web/20260430214645/https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1686,/0/default.jpg"
+    },
+    "bedroom": {
+      "title": "아를의 침실",
+      "artist": "빈센트 반 고흐",
+      "provider": "시카고 미술관",
+      "page": "https://www.artic.edu/artworks/28560/the-bedroom",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.artic.edu/open-access/open-access-images",
+      "download": "https://web.archive.org/web/20260430214633id_/https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+      "acquiredSha256": "7b0cb3c2514181a95a15706c5863bf6a9602d52d7d844259475a98434d0ae556",
+      "file": "assets/bedroom.jpg",
+      "pixels": [
+        1600,
+        1253
+      ],
+      "sha256": "0918115780b30cfc3dac5a8378de283717088041adc4e3fb226021cfc38aa7c4",
+      "objectNumber": "1926.417",
+      "collectionCredit": "Helen Birch Bartlett Memorial Collection",
+      "sourcePixels": [
+        1686,
+        1320
+      ],
+      "museumImage": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+      "museumRecord": "https://api.artic.edu/api/v1/artworks/28560/manifest.json",
+      "acquisition": "시카고 미술관 공식 IIIF 원본 URL의 2026-04-30 Internet Archive 보존본에서 미술관 JPEG 원본 바이트를 수신. Internet Archive의 공개 CDX 색인에 기록된 원본 URL·시각·SHA-1 및 별도 보존되어 있는 파일의 SHA-256과 검증. 위키미디어 파일 미사용.",
+      "artistCredit": "Digital image courtesy of the Art Institute of Chicago.",
+      "originOfAcquiredFile": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+      "archivePayloadSHA1Base32": "UJK6Z5U324U5QT3NYVJNOCPZUP2NG433",
+      "officialObjectRightsSnapshot": "https://web.archive.org/web/20260901105608/https://www.artic.edu/artworks/28560/the-bedroom",
+      "officialRightsPolicySnapshot": "https://web.archive.org/web/20261117005335/https://www.artic.edu/open-access/open-access-images",
+      "mirror": "https://web.archive.org/web/20260430214633/https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg"
+    },
+    "sunday": {
+      "title": "그랑드 자트 섬의 일요일 오후",
+      "artist": "조르주 쇠라",
+      "provider": "시카고 미술관",
+      "page": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.artic.edu/open-access/open-access-images",
+      "download": "https://web.archive.org/web/20260430214537id_/https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+      "acquiredSha256": "14a893bee0c73c9bae05508c1901e2cdf7940d4686988d17360d098dff561d7f",
+      "file": "assets/sunday.jpg",
+      "pixels": [
+        1600,
+        1072
+      ],
+      "sha256": "9592cf95f74e5cf8a4f67dd410863623130c032b6991f1461d2f514061a98e0c",
+      "objectNumber": "1926.224",
+      "collectionCredit": "Helen Birch Bartlett Memorial Collection",
+      "sourcePixels": [
+        1686,
+        1130
+      ],
+      "museumImage": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+      "museumRecord": "https://api.artic.edu/api/v1/artworks/27992/manifest.json",
+      "acquisition": "시카고 미술관 공식 IIIF 원본 URL의 2026-04-30 Internet Archive 보존본에서 미술관 JPEG 원본 바이트를 수신. Internet Archive의 공개 CDX 색인에 기록된 원본 URL·시각·SHA-1 및 별도 보존되어 있는 파일의 SHA-256과 검증. 위키미디어 파일 미사용.",
+      "artistCredit": "Digital image courtesy of the Art Institute of Chicago.",
+      "originOfAcquiredFile": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+      "archivePayloadSHA1Base32": "ZL5A3J7YELJVAST27CKR4IXWS77QMITX",
+      "officialObjectRightsSnapshot": "https://web.archive.org/web/20261113235804/https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+      "officialRightsPolicySnapshot": "https://web.archive.org/web/20261117005335/https://www.artic.edu/open-access/open-access-images",
+      "mirror": "https://web.archive.org/web/20260430214537/https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg"
+    },
+    "pearl": {
+      "title": "진주 귀걸이를 한 소녀",
+      "artist": "요하네스 페르메이르",
+      "provider": "마우리츠하위스 미술관 · 유로피아나",
+      "page": "https://www.europeana.eu/en/item/2021672/resource_document_mauritshuis_670",
+      "license": "퍼블릭 도메인 마크 1.0",
+      "permission": "퍼블릭 도메인으로 표시된 이미지예요. 밑그림과 결과지에 쓸 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "photographer": "Margareta Svensson",
+      "policy": "https://www.europeana.eu/en/item/2021672/resource_document_mauritshuis_670",
+      "download": "https://www.mauritshuis.nl/media/wlola5to/0670_repro_2.jpg",
+      "acquiredSha256": "85e438a95db957491b2e77defa23266c7b806428079ca9149308794875aecedd",
+      "file": "assets/pearl.jpg",
+      "pixels": [
+        1309,
+        1550
+      ],
+      "sha256": "212e60621ca414fbf8aad1cc3bb8b17626a7207f97278f1e214466f87fb03b60",
+      "objectNumber": "670",
+      "fullCredit": "Johannes Vermeer, Girl with a Pearl Earring, c. 1665. Mauritshuis, The Hague. Photo: Margareta Svensson. Via Europeana, Public Domain Mark 1.0.",
+      "sourcePixels": [
+        2112,
+        2500
+      ],
+      "museumRecord": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "retrievalProxy": "https://proxy.europeana.eu/media/2021672/resource_document_mauritshuis_670/3771638bdbc73831537d9d4f1789a481?recordApiUrl=https%3A%2F%2Fapi.europeana.eu%2Frecord",
+      "suppliedFileNote": "유로피아나에 등록한 디지털 파일이 다운로드된 같은 사진임을 SHA-256으로 대조함."
+    },
+    "mona": {
+      "title": "모나리자",
+      "artist": "레오나르도 다빈치",
+      "provider": "한국저작권위원회 공유마당",
+      "page": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200018&wrtSn=13266923",
+      "license": "저작권 만료",
+      "permission": "공유마당이 만료 저작물로 공개해 밑그림과 결과지에 쓸 수 있어요.",
+      "terms": "https://gongu.copyright.or.kr/gongu/main/contents.do?menuNo=200091",
+      "edit": "공유마당 제공 이미지 전체 사용",
+      "policy": "https://gongu.copyright.or.kr/gongu/main/contents.do?menuNo=200091",
+      "download": "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13266923&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMC8yMS9DTFMxMDAwNC8xMzI2NjkyM19XUlRfMjFfQ0xTMTAwMDRfMjAyMDEyMThfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+      "acquiredSha256": "00a405ec971b6deb68fbb2cadee453476eabefd69d0b9ecc87342a47bfd95ead",
+      "file": "assets/mona.jpg",
+      "pixels": [
+        497,
+        740
+      ],
+      "sha256": "00a405ec971b6deb68fbb2cadee453476eabefd69d0b9ecc87342a47bfd95ead",
+      "collection": "루브르 박물관",
+      "sourcePixels": [
+        497,
+        740
+      ]
+    },
+    "cezanne": {
+      "title": "사과와 복숭아가 있는 정물",
+      "artist": "폴 세잔",
+      "provider": "미국 국립미술관(워싱턴)",
+      "page": "https://www.nga.gov/artworks/45986-still-life-apples-and-peaches",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "원작의 전체 구도와 비율을 유지해 웹용 크기로 조정",
+      "policy": "https://www.nga.gov/terms-and-notices",
+      "download": "https://api.nga.gov/iiif/5c394976-ec50-4c25-9c36-a39365a5fffe/full/full/0/default.jpg?attachment_filename=still_life_with_apples_and_peaches_1959.15.1.jpg",
+      "acquiredSha256": "e204d0afdf68d435101cbf862b4da69d4b54e37a90ae5b0f06d0f8f0b0f0bb7d",
+      "file": "assets/cezanne.jpg",
+      "pixels": [
+        1600,
+        1281
+      ],
+      "sha256": "c995eb23fb0e1a3a2832f7d13e2472cb0818f3e9f83dbd096319889aa13a164f",
+      "objectNumber": "1959.15.1",
+      "fullCredit": "Courtesy National Gallery of Art, Washington, Gift of Eugene and Agnes E. Meyer",
+      "sourcePixels": [
+        4096,
+        3280
+      ],
+      "checked": "2026-11-22",
+      "sketches": {
+        "preparation": "접시와 겹친 과일의 모양을 원작에서 추출한 선 위에 다시 따서 정리함",
+        "simple": {
+          "file": "assets/guides/cezanne-simple.png",
+          "pixels": [
+            1060,
+            849
+          ],
+          "sha256": "55e5bbfb8b252474c7fdb642dc2970c0e73acf7be4d946bbb43436e576d133fd"
+        },
+        "detailed": {
+          "file": "assets/guides/cezanne-detailed.png",
+          "pixels": [
+            1060,
+            849
+          ],
+          "sha256": "8156ef32a8f0c1a4fb739c32db0d8c8329748f7c2cc914511ef9fdf5759f1d27"
+        }
+      }
+    },
+    "scream": {
+      "title": "절규",
+      "artist": "에드바르 뭉크",
+      "provider": "노르웨이 국립미술관 (Nasjonalmuseet)",
+      "page": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939",
+      "license": "CC BY 4.0",
+      "permission": "작품과 사진의 출처, 이용 조건, 바꾼 점을 적으면 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "photographer": "Børre Høstland",
+      "policy": "https://www.nasjonalmuseet.no/en/collection/about-the-collection/about-copyright/",
+      "download": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00939.tif/full/1450,/0/default.jpg",
+      "acquiredSha256": "674ff5433c8fdca0ff568eba4685a65e187ebe648237eaaab67e3cc3192f51ae",
+      "file": "assets/scream.jpg",
+      "pixels": [
+        1248,
+        1550
+      ],
+      "sha256": "1043435133af3a3e7bdedb84e2683bd07de0943d157973e6d141a2cb1adfa981",
+      "objectNumber": "NG.M.00939",
+      "fullCredit": "Edvard Munch, The Scream, 1893. Photo: Børre Høstland / Nasjonalmuseet (The National Museum, Norway), CC BY 4.0.",
+      "sourcePixels": [
+        1450,
+        1801
+      ],
+      "museumDownload": "https://ms01.nasjonalmuseet.no/api/objects/download?filename=NG.M.00939.tif&size=full"
+    },
+    "circles": {
+      "title": "동심원이 있는 정사각형",
+      "artist": "바실리 칸딘스키",
+      "provider": "뮌헨 렌바흐하우스 미술관",
+      "page": "https://www.lenbachhaus.de/en/digital/collection-online/detail/farbstudie-quadrate-mit-konzentrischen-ringen-30017624",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://www.lenbachhaus.de/fileadmin/user_upload/images/GMS_446%23%23KandinskyW_ONLINE.jpg",
+      "acquiredSha256": "f0247c4b7416b236686c1142064e1fdc3144cf66e46240fa4d2f773d7d5b7ada",
+      "file": "assets/circles.jpg",
+      "pixels": [
+        1600,
+        1212
+      ],
+      "sha256": "bbabc45a826ef3f4f15d32d3fa1bb59237913c75d6fabc830df2358223c03bef",
+      "objectNumber": "GMS 446",
+      "fullCredit": "Städtische Galerie im Lenbachhaus und Kunstbau München, Gabriele Münter Stiftung 1957",
+      "sourcePixels": [
+        2000,
+        1515
+      ]
+    },
+    "cats": {
+      "title": "참새와 고양이(묘작도)",
+      "artist": "변상벽",
+      "provider": "국립중앙박물관",
+      "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=1013&schM=view&searchId=search",
+      "license": "공공누리 제1유형 · 출처표시",
+      "permission": "출처를 밝히면 그림을 바꾸고 나눌 수 있어요.",
+      "terms": "https://www.kogl.or.kr/info/licenseType1.do",
+      "edit": "원작의 전체 구도와 비율을 유지해 웹용 크기로 조정",
+      "policy": "https://www.kogl.or.kr/info/licenseType1.do",
+      "download": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925161402751/duk001003-000-80001.jpg",
+      "acquiredSha256": "a8a8ed08575f6903576b40d6222b41f00d3854d93a178f463816c2ce69f35a70",
+      "file": "assets/cats.jpg",
+      "pixels": [
+        734,
+        1600
+      ],
+      "sha256": "95063beeaada00d5b9d1582fd483f9748c99ed7b43094e6f004cddfe6347aa48",
+      "objectNumber": "덕수1003",
+      "fullCredit": "변상벽 〈참새와 고양이(묘작도)〉, 조선 후기 · 국립중앙박물관(덕수1003) · 공공누리 제1유형 · www.museum.go.kr",
+      "sourcePixels": [
+        1376,
+        3000
+      ],
+      "checked": "2026-11-22",
+      "sketches": {
+        "preparation": "원작의 전체 구도에서 두 고양이의 자세·눈매와 참새를 따라 그릴 수 있도록 윤곽선을 다듬음",
+        "simple": {
+          "file": "assets/guides/cats-simple.png",
+          "pixels": [
+            540,
+            1177
+          ],
+          "sha256": "79ab9d11f90b52ddb2b5a52e6ad3aafcfb2481cfbfa8eb78f532ab81d7a6b1bf"
+        },
+        "detailed": {
+          "file": "assets/guides/cats-detailed.png",
+          "pixels": [
+            540,
+            1177
+          ],
+          "sha256": "107f6bc0331815816b7b26c7a8ad349a51d8ecbd5be878eaf4f453b79716e7d4"
+        }
+      }
+    },
+    "ssireum": {
+      "title": "씨름",
+      "artist": "김홍도",
+      "provider": "국립중앙박물관",
+      "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=551&schM=view",
+      "license": "공공누리 제1유형 · 출처표시",
+      "permission": "출처를 밝히면 그림을 바꾸고 나눌 수 있어요.",
+      "terms": "https://www.kogl.or.kr/info/licenseType1.do",
+      "edit": "촬영용 색상표와 바깥 여백을 제외하고 크기 조정",
+      "policy": "https://www.kogl.or.kr/info/licenseType1.do",
+      "download": "https://www.museum.go.kr/relic_image/PS01001001/bon006/2016/1213161649247/bon006504-22-01.jpg",
+      "acquiredSha256": "cec24a0615d7f796225333eba65261ad642e37636466ab28abb61302d6f4c307",
+      "file": "assets/ssireum.jpg",
+      "pixels": [
+        1335,
+        1600
+      ],
+      "sha256": "fc42d075a8b63e101071ce880852cf1608bee069e3200bb16c103be081fccecd",
+      "objectNumber": "본관6504 - 22",
+      "fullCredit": "김홍도 〈씨름〉, 조선 18세기 후반 · 이미지 제공 국립중앙박물관 (본관6504 - 22) · 공공누리 제1유형 · www.museum.go.kr",
+      "sourcePixels": [
+        3000,
+        2460
+      ],
+      "cropBox": [
+        544,
+        90,
+        2446,
+        2370
+      ]
+    },
+    "inwang": {
+      "title": "인왕제색도",
+      "artist": "정선",
+      "provider": "국립중앙박물관",
+      "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=36549667&schM=view&searchId=search",
+      "license": "공공누리 제1유형 · 출처표시",
+      "permission": "출처를 밝히면 그림을 바꾸고 나눌 수 있어요.",
+      "terms": "https://www.kogl.or.kr/info/licenseType1.do",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.kogl.or.kr/info/licenseType1.do",
+      "download": "https://www.museum.go.kr/relic_image/PS01001001/lkh000/2023/0106142242505/lkh000001-000-80001.jpg",
+      "acquiredSha256": "2f238a3843b0dee4f322ba9ad924218ce57c3d493bb2f5c55ad5b713bb4dd9eb",
+      "file": "assets/inwang.jpg",
+      "pixels": [
+        1600,
+        915
+      ],
+      "sha256": "3d40342190d848ead6f29c80c25b862f03d2ff0af7cf4d3e274513d62b0a0b3c",
+      "objectNumber": "건희1",
+      "fullCredit": "정선 〈인왕제색도〉, 1751년 · 이미지 제공 국립중앙박물관 (건희1) · 공공누리 제1유형 · www.museum.go.kr",
+      "sourcePixels": [
+        3000,
+        1715
+      ]
+    }
+  },
+  "replacement": {
+    "previous": "앙리 루소 〈공놀이하는 사람들〉",
+    "previousPage": "https://www.guggenheim.org/artwork/3542",
+    "previousTerms": "https://www.guggenheim.org/terms-conditions/",
+    "replacement": "앙리 루소 〈적도의 정글〉",
+    "reason": "기존 이미지의 변경·공개 배포를 허용하는 공식 출처를 확인하지 못해, 미국 국립미술관이 CC0로 제공한 같은 작가의 작품을 사용."
+  },
+  "archivedWorks": {
+    "wave": {
+      "title": "가나가와 해변의 높은 파도 아래",
+      "artist": "가쓰시카 호쿠사이",
+      "provider": "메트로폴리탄 미술관",
+      "page": "https://www.metmuseum.org/art/collection/search/45434",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.metmuseum.org/hubs/open-access",
+      "download": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/source",
+      "acquiredSha256": "57b3c62ea1c4e10633ddc387a01b4166f6e4adaad307e1807ce9483a96385741",
+      "file": "assets/previous/wave.jpg",
+      "pixels": [
+        1600,
+        1076
+      ],
+      "sha256": "e9616d7e128760fd60d57f116847522f50d57fa91a42114475226c6e66de9829",
+      "objectNumber": "JP1847",
+      "fullCredit": "The Metropolitan Museum of Art, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+      "sourcePixels": [
+        3859,
+        2594
+      ]
+    },
+    "jungle": {
+      "title": "적도의 정글",
+      "artist": "앙리 루소",
+      "provider": "미국 국립미술관",
+      "page": "https://www.nga.gov/artworks/46688-equatorial-jungle",
+      "license": "CC0 1.0",
+      "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "edit": "전체 구도를 유지해 웹용 크기로 조정",
+      "policy": "https://www.nga.gov/terms-and-notices",
+      "download": "https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef/full/!1600,1600/0/default.jpg",
+      "acquiredSha256": "9599f3db0328b6b3d78851017a315ac7f48b2ff14b489812780f763d40a67034",
+      "file": "assets/previous/jungle.jpg",
+      "pixels": [
+        1469,
+        1600
+      ],
+      "sha256": "9599f3db0328b6b3d78851017a315ac7f48b2ff14b489812780f763d40a67034",
+      "objectNumber": "1963.10.213",
+      "fullCredit": "Courtesy National Gallery of Art, Washington, Chester Dale Collection",
+      "sourcePixels": [
+        1469,
+        1600
+      ]
+    }
+  },
+  "changes": [
+    {
+      "date": "2026-11-22",
+      "previous": "wave",
+      "replacement": "cezanne"
+    },
+    {
+      "date": "2026-11-22",
+      "previous": "jungle",
+      "replacement": "cats"
+    }
+  ]
+}
