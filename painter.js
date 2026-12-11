@@ -47,6 +47,7 @@
     return edges;
   }
   const preparedPapers = new Map([
+    ['assets/study/paper-plane-mobile.png', {width:1200, height:900, guide:'assets/guides/paper-plane-mobile'}],
     ['assets/cezanne.jpg', {width:1200, height:900, guide:'assets/guides/cezanne'}],
     ['assets/cats.jpg', {width:600, height:1200, guide:'assets/guides/cats'}]
   ]);

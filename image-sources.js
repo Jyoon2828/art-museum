@@ -115,5 +115,13 @@ const ART_IMAGE_SOURCES = {
     "permission": "자유롭게 복사하고 바꾸고 나눌 수 있어요.",
     "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
     "edit": "전체 구도를 유지해 웹용 크기로 조정"
+  },
+  "stravinsky": {
+    "provider": "동아출판 · 파리시",
+    "page": "https://www.paris.fr/pages/la-fontaine-stravinsky-retrouve-son-eclat-decouvrez-ses-secrets-24204",
+    "license": "공식 자료로 감상",
+    "permission": "영상은 제공 기관에서 재생해요. 그림 활동에는 이 미술관에서 만든 설계 도안을 사용해요.",
+    "terms": "https://nikidesaintphalle.org/faq/",
+    "edit": "창작 설계 도안 〈종이비행기 모빌〉 · 나의 작은 미술관"
   }
 };

@@ -144,6 +144,40 @@ small,.small { font-size: 14px; }
 .question-title { font: 400 clamp(22px,2.1vw,33px)/1.48 var(--serif); letter-spacing: -.055em; word-break: keep-all; }
 .question-title:focus { outline: none; }
 .hint { font-size: clamp(15px,1.25vw,18px); color: var(--muted); margin: 5px 0 13px; }
+
+/* The film card links to the publisher. Its water rings are an original graphic. */
+.film-poster {
+  position: relative; isolation: isolate; overflow: hidden; color: #fff9ee;
+  background: linear-gradient(128deg,#203f42 3%,#365e5c 58%,#51716b 100%);
+}
+.film-poster::before,.film-poster::after {
+  position: absolute; content: ""; pointer-events: none; z-index: -1;
+  width: 88%; height: 65%; border-radius: 50%; border: 1px solid #c8d7c655;
+  box-shadow: 0 0 0 11px #e4d1a114,0 0 0 12px #dbd3a53d,0 0 0 31px #c5d9ce12,0 0 0 32px #c7d8cd40;
+}
+.film-poster::before { left: -53%; bottom: -27%; transform: rotate(-22deg); }
+.film-poster::after { right: -53%; top: -30%; transform: rotate(-32deg); }
+.film-tile { display: flex; flex-direction: column; gap: 7px; align-items: center; justify-content: center; width: 100%; height: 100%; font-size: clamp(15px,1.25vw,20px); }
+.film-play { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #f0ddaa; background: #132e3044; color: #f4d598; }
+.film-play .icon { width: 23px; height: 23px; margin-left: 3px; }
+.film-panel { display: grid; place-items: center; min-height: 0; overflow: auto; padding: clamp(10px,2vmin,25px); }
+.modal .film-panel { min-height: clamp(195px,42dvh,360px); border-radius: 8px; }
+.film-controls { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.film-provider { color: #f3e5c4; font-size: 15px; margin-bottom: 8px; }
+.film-main,.film-alternate { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.film-main { gap: 8px; padding: 8px 20px; color: #243f40; background: #fff3d9; border-radius: 7px; font-weight: bold; text-decoration: none; }
+.film-main .icon { width: 19px; height: 19px; }
+.film-main:hover { background: #fffaf0; }
+.film-alternate { color: #fff9e9; text-underline-offset: 4px; }
+.film-controls p { margin: 2px 0; color: #f6eee1; font-size: 14px; }
+.paper-qr { display: grid; place-items: center; gap: 3px; padding: 6px; color: #473a48; font-size: 14px; }
+.paper-art .paper-qr img { display: block; max-width: 100%; width: clamp(72px,11vw,130px); height: auto; background: white; }
+@media (max-height: 580px) {
+  .film-provider { margin-bottom: 0; }
+  .film-controls { gap: 0; }
+}
+
+
 .question-card textarea { flex: 1; min-height: 112px; resize: none; border: 1px solid #cdbebb; border-radius: 8px; padding: 9px 13px; font-size: clamp(17px,1.55vw,22px); line-height: 1.8; background-color: #fffdf7; background-image: repeating-linear-gradient(transparent 0 calc(1.8em - 1px),#eae3da calc(1.8em - 1px) 1.8em); background-origin: content-box; }
 .question-card.invalid textarea { border: 2px solid #a64e41; }
 .question-help { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--muted); }

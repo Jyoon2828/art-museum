@@ -450,5 +450,61 @@
       "previous": "jungle",
       "replacement": "cats"
     }
-  ]
+  ],
+  "linkedWorks": {
+    "stravinsky": {
+      "title": "스트라빈스키 분수",
+      "artist": "니키 드 생팔 · 장 팅겔리",
+      "date": "1983",
+      "city": "파리",
+      "checked": "2026-12-11",
+      "provider": "동아출판 · 파리시",
+      "page": "https://www.paris.fr/pages/la-fontaine-stravinsky-retrouve-son-eclat-decouvrez-ses-secrets-24204",
+      "license": "공식 자료로 감상",
+      "permission": "영상은 제공 기관에서 재생해요. 그림 활동에는 이 미술관에서 만든 설계 도안을 사용해요.",
+      "terms": "https://nikidesaintphalle.org/faq/",
+      "edit": "창작 설계 도안 〈종이비행기 모빌〉 · 나의 작은 미술관",
+      "publisherIndex": "https://file.douclass.com/c2/ens/donga_qr_art_4/index.html",
+      "video": "https://qr.t25.kr/EL22ART42TOT05802",
+      "alternateVideo": "https://www.youtube.com/watch?v=zcHawKVOS08",
+      "presentation": "제공 기관의 원작 영상으로 연결. 수업용 QR은 영상 페이지 주소를 담습니다.",
+      "study": {
+        "title": "종이비행기 모빌",
+        "creator": "나의 작은 미술관",
+        "use": "독자적으로 그린 수업 도안. 인쇄·색칠·수정·공유 가능.",
+        "illustration": {
+          "file": "assets/study/paper-plane-mobile.png",
+          "pixels": [
+            1080,
+            810
+          ],
+          "sha256": "bff130a29f03166cfbfb73f9b72d4d2d447209d8a52d0c012391081307ff895d"
+        },
+        "simple": {
+          "file": "assets/guides/paper-plane-mobile-simple.png",
+          "pixels": [
+            1080,
+            810
+          ],
+          "sha256": "d0ed61265f6395a6d5cb7fd24cd3fc04e543116735ae19b1622203273d678329"
+        },
+        "detailed": {
+          "file": "assets/guides/paper-plane-mobile-detailed.png",
+          "pixels": [
+            1080,
+            810
+          ],
+          "sha256": "e9f16e8add267e7159e64ef72f5cd10e46879d31ea2e6bf7f8a0cdf8f90d95d7"
+        }
+      },
+      "qr": {
+        "file": "assets/study/stravinsky-video-qr.png",
+        "pixels": [
+          444,
+          444
+        ],
+        "sha256": "15a1d3742570d7ed46b9a1cc2d6acbe6e32d33711ee92767680b3220e31b41e3"
+      }
+    }
+  }
 }

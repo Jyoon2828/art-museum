@@ -133,6 +133,16 @@ Städtische Galerie im Lenbachhaus und Kunstbau München, Gabriele Münter Stift
 
 [작품 기록](https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=36549667&schM=view&searchId=search) · [제공처의 이용 안내](https://www.kogl.or.kr/info/licenseType1.do) · [이용 조건](https://www.kogl.or.kr/info/licenseType1.do) · [제공 이미지](https://www.museum.go.kr/relic_image/PS01001001/lkh000/2023/0106142242505/lkh000001-000-80001.jpg)
 
+## 영상으로 감상하는 조각
+
+**니키 드 생팔 · 장 팅겔리 〈스트라빈스키 분수〉** · 1983년, 프랑스 파리. 학생은 제공 기관의 페이지에서 원작을 감상합니다.
+
+- 동아출판 미술 4학년 58쪽. [교과서 감상 영상](https://qr.t25.kr/EL22ART42TOT05802) · [공식 자료 목록](https://file.douclass.com/c2/ens/donga_qr_art_4/index.html)
+- 그랑 팔레 공식 영상. Claude Vittiglio, TV5MONDE / Rmn–Grand Palais, 2014. [감상 영상](https://www.youtube.com/watch?v=zcHawKVOS08)
+- 파리시 작품 해설과 작가재단의 이미지 이용 안내. [파리시](https://www.paris.fr/pages/la-fontaine-stravinsky-retrouve-son-eclat-decouvrez-ses-secrets-24204) · [니키 자선미술재단](https://nikidesaintphalle.org/faq/)
+
+**수업용 설계 도안 〈종이비행기 모빌〉**은 나의 작은 미술관에서 독자적으로 그린 모빌 설계 예시입니다. 인쇄·색칠·수정·공유할 수 있습니다. 감상 결과지의 QR 코드는 동아출판 공식 영상 페이지의 주소를 담습니다. 자료 확인일은 2026년 12월 11일입니다.
+
 ## 학생 작품에 붙는 출처
 
 감상 결과지에는 원작 이미지의 작가·작품명·제공 기관·이용 조건과 주소가 들어갑니다. 사진가가 표시된 파일에는 사진가 이름도 함께 들어갑니다. 인쇄용 스케치와 밑그림을 사용한 학생 그림에는 윤곽선을 추출한 사실을 표시합니다. 빈 도화지에 그린 그림이나 직접 올린 사진만 저장하면 학생의 그림만 담깁니다.
